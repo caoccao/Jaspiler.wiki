@@ -2,10 +2,10 @@ Welcome to the Jaspiler wiki!
 
 # Tech Detail
 
-* [[Jaspiler Design|Tech Detail Jaspiler Design]]
+* [[Jaspiler Design | tech-detail/Jaspiler Design]]
 
 # Q & A
 
-* [[Why do I Need a Java to Java Transpiler? | QnA Why do I Need a Java to Java Transpiler]]
-* [[What's the Status of Jaspiler? | QnA What's the Status of Jaspiler]]
-* [[Why is the Jar File So Large? | QnA Why is the Jar File So Large]]
+* [[Why do I Need a Java to Java Transpiler? | q--a/Why do I Need a Java to Java Transpiler]]
+* [[What's the Status of Jaspiler? | q--a/What's the Status of Jaspiler]]
+* [[Why is the Jar File So Large? | q--a/Why is the Jar File So Large]]
