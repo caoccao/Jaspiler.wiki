@@ -3,6 +3,7 @@ Welcome to the Jaspiler wiki!
 # Tech Detail
 
 * [Design](Tech-Detail-Design)
+* [API Spec](../blob/main/scripts/node/jaspiler/index.d.ts)
 
 # Q & A
 
