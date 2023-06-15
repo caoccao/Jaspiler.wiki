@@ -8,3 +8,7 @@
 # What's the Status of Jaspiler?
 
 Jaspiler is at its early stage with limited feature set. You are welcome taking a try. Jaspiler is expected to be a community driven open-source project, so if you want a feature, either you raise an issue, wait for the community to prioritize it, or you submit a pull request.
+
+# Why is the Jar File So Large?
+
+Jaspiler jar file an all-in-one jar file with all the dependencies. It is large because it embeds [Javet](https://github.com/caoccao/Javet) (~50MB) to provide the Node.js runtime environment.
