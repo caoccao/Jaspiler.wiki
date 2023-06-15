@@ -2,7 +2,7 @@ Welcome to the Jaspiler wiki!
 
 # Tech Detail
 
-* [[Jaspiler Design | tech-detail/Jaspiler Design]]
+* [Design](Tech-Detail-Design)
 
 # Q & A
 
