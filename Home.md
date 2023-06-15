@@ -7,6 +7,7 @@
 # Tech Detail
 
 * [Design](Tech-Detail-Design)
+* [Development](Tech-Detail-Development)
 * [API Spec](../blob/main/scripts/node/jaspiler/index.d.ts)
 
 # Q & A
