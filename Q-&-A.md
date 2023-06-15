@@ -11,4 +11,4 @@ Jaspiler is at its early stage with limited feature set. You are welcome taking 
 
 # Why is the Jar File So Large?
 
-Jaspiler jar file an all-in-one jar file with all the dependencies. It is large because it embeds [Javet](https://github.com/caoccao/Javet) (~50MB) to provide the Node.js runtime environment.
+Jaspiler jar file an all-in-one jar file with all the dependencies. It is large because it embeds [Javet](https://github.com/caoccao/Javet) (30+MB) to provide the Node.js runtime environment.
