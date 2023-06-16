@@ -12,3 +12,15 @@
 cd scripts/node
 npm install
 ```
+
+# Build
+
+```shell
+gradle build
+```
+
+# Test
+
+```shell
+gradle test
+```
