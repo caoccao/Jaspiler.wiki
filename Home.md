@@ -6,6 +6,7 @@
 
 # Tech Detail
 
+* [Intro](https://drive.google.com/drive/folders/1S13t-dCvkT6QwHSudZDvdJy1KikJLjSq?usp=drive_link)
 * [Design](Tech-Detail-Design)
 * [Development](Tech-Detail-Development)
 * [API Spec](../blob/main/scripts/node/jaspiler/index.d.ts)
