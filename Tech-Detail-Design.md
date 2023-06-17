@@ -15,3 +15,5 @@ Babel provides a much better experience in terms of transforming JavaScript code
 ## How does Jaspiler Get the AST?
 
 Jaspiler has its own implementation on the official `JavaCompiler` API built-in with JDK. So, the AST is the same as what `javac` sees. Yes, that's 100% compatible. This design is top of the line compared to other third-party implementations.
+
+![image](https://github.com/caoccao/Jaspiler/assets/17514279/6be3e1d5-353d-442e-a706-021daf6ba71a)
