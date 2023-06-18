@@ -18,3 +18,7 @@ Jaspiler has its own implementation on the official `JavaCompiler` API built-in 
 
 ![Jaspiler Design Compiler](https://github.com/caoccao/Jaspiler/assets/17514279/86998f95-b40a-4348-a721-ddf4159ca8fc)
 
+## How do the Plugins Work?
+
+![Jaspiler Design Plugins](https://github.com/caoccao/Jaspiler/assets/17514279/b063db2b-9650-47a9-a285-7f4c941a0344)
+
