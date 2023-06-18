@@ -2,7 +2,7 @@
 
 There is a Node.js runtime embedded in Jaspiler. It hosts multiple Babel flavored transform plugins that transform the Java code at AST level. Thanks to [Javet](https://github.com/caoccao/Javet) (an awesome way of embedding Node.js and V8 in Java), Jaspiler is able to run JavaScript code easily.
 
-![jaspiler design overview](https://github.com/caoccao/Jaspiler/assets/17514279/dc7aa312-5cd6-42aa-8bee-08e077699c2f)
+![Jaspiler Design Overview](https://github.com/caoccao/Jaspiler/assets/17514279/dc7aa312-5cd6-42aa-8bee-08e077699c2f)
 
 With the help of [Javet](https://github.com/caoccao/Javet), Jaspiler injects a global namespace `jaspiler` that enables the transform, AST manipulation, etc.
 
@@ -14,6 +14,7 @@ Babel provides a much better experience in terms of transforming JavaScript code
 
 ## How does Jaspiler Get the AST?
 
-Jaspiler has its own implementation on the official `JavaCompiler` API built-in with JDK. So, the AST is the same as what `javac` sees. Yes, that's 100% compatible. This design is top of the line compared to other third-party implementations.
+Jaspiler has its own implementation on the official `JavaCompiler` API built-in with JDK. So, the AST is the same as what `javac` sees. Yes, that's 100% compatible. This design is at top of the line compared to other third-party implementations.
 
-![image](https://github.com/caoccao/Jaspiler/assets/17514279/6be3e1d5-353d-442e-a706-021daf6ba71a)
+![Jaspiler Design Compiler](https://github.com/caoccao/Jaspiler/assets/17514279/86998f95-b40a-4348-a721-ddf4159ca8fc)
+
