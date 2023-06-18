@@ -20,5 +20,12 @@ Jaspiler has its own implementation on the official `JavaCompiler` API built-in 
 
 ## How do the Plugins Work?
 
+The plugins are written in a JavaScript file loaded by the Node.js runtime embedded in Jaspiler. The plugin API is very much similar to the the Babel plugin API.
+
 ![Jaspiler Design Plugins](https://github.com/caoccao/Jaspiler/assets/17514279/b063db2b-9650-47a9-a285-7f4c941a0344)
 
+A plugin is able to do:
+
+* Traverse the downstream and upstream AST.
+* Make changes to the AST.
+* Get the internal Java compiler interface detail.
