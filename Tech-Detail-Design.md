@@ -24,8 +24,10 @@ The plugins are written in a JavaScript file loaded by the Node.js runtime embed
 
 ![Jaspiler Design Plugins](https://github.com/caoccao/Jaspiler/assets/17514279/b063db2b-9650-47a9-a285-7f4c941a0344)
 
-A plugin is able to do:
+A plugin is able to:
 
 * Traverse the downstream and upstream AST.
 * Make changes to the AST.
 * Get the internal Java compiler interface detail.
+
+Plugin interface is defined in [jaspiler/index.d.ts](../blob/main/scripts/node/jaspiler/index.d.ts).
