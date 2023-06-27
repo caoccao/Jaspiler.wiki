@@ -41,12 +41,13 @@ Most of the Jaspiler features are available in both Node.js and JVM.
 
 |  Objective                  |  Feature                 |  Node.js |  JVM |
 |-----------------------------|--------------------------|:--------:|:----:|
-| Get AST from Java code      | Transform API            | ✔️       | ✔️   |
+| Get AST                     | Transform API            | ✔️       | ✔️   |
 | Transform via visitor       | Transform Plugins        | ✔️       | ✔️   |
+| Traverse AST                | Transform Plugin Visitor | ✔️       | ✔️   |
+| Transform via AST           | AST                      | ✔️       | ✔️   |
 | Declarative transformation  | Annotation               | ✔️       |      |
 | Imperative transformation   | AST                      | ✔️       | ✔️   |
-| Traverse the Java code base | Transform Plugin Visitor | ✔️       | ✔️   |
-| Transform via AST           | AST                      | ✔️       | ✔️   |
+
 
 The Node.js solution is recommended because it outweighs JVM at:
 
