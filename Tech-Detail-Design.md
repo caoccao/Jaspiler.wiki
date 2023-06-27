@@ -31,3 +31,19 @@ A plugin is able to:
 * Get the internal Java compiler interface detail.
 
 Plugin interface is defined in [jaspiler/index.d.ts](../blob/main/scripts/node/jaspiler/index.d.ts).
+
+## Node.js vs. JVM
+
+Most of the Jaspiler features are available in both Node.js and JVM.
+
+* If you are a JavaScript developer, please go with the Node.js one.
+* If you are a Java developer, please go with the JVM one.
+
+|  Objective                  |  Feature                 |  Node.js |  JVM |
+|-----------------------------|--------------------------|:--------:|:----:|
+| Get AST from Java code      | Transform API            | ✔️       | ✔️   |
+| Transform via visitor       | Transform Plugins        | ✔️       | ✔️   |
+| Declarative transformation  | Annotation               |          | ✔️   |
+| Imperative transformation   | Code                     | ✔️       | ✔️   |
+| Traverse the Java code base | Transform Plugin Visitor | ✔️       | ✔️   |
+| Transform via AST           | AST                      | ✔️       | ✔️   |
