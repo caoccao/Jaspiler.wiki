@@ -36,3 +36,13 @@ public class B {
 ```
 
 The complete code is at [01_quick_start.js](../blob/main/scripts/node/tutorials/01_quick_start.js)
+
+# Typical Usage
+
+* Create `test.js`
+   * Write a plugin (optional)
+   * Write a visitor (optional)
+   * Write some event listeners (optional)
+   * Write transformation logic in the listeners (optional)
+   * Call `jaspiler.transformSync` in the end
+* Call `java -jar Jaspiler-${version}.jar test.js`
