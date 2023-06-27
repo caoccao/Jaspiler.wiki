@@ -36,8 +36,8 @@ Plugin interface is defined in [jaspiler/index.d.ts](../blob/main/scripts/node/j
 
 Most of the Jaspiler features are available in both Node.js and JVM.
 
-* If you are a JavaScript developer, please go with the Node.js one.
-* If you are a Java developer, please go with the JVM one.
+* If you are a JavaScript developer, please go with the Node.js solution.
+* If you are a Java developer, please go with the JVM solution.
 
 |  Objective                  |  Feature                 |  Node.js |  JVM |
 |-----------------------------|--------------------------|:--------:|:----:|
@@ -48,8 +48,10 @@ Most of the Jaspiler features are available in both Node.js and JVM.
 | Traverse the Java code base | Transform Plugin Visitor | ✔️       | ✔️   |
 | Transform via AST           | AST                      | ✔️       | ✔️   |
 
-Node.js is recommended because it outweighs JVM at:
+The Node.js solution is recommended because it outweighs JVM at:
 
 * Compatibility
 * Flexibility
 * Productivity
+
+The JVM solution has to directly reference the Jaspiler jar file and be compiled so that it's quite hard to change the transformation algorithm on the fly.
