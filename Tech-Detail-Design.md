@@ -47,3 +47,9 @@ Most of the Jaspiler features are available in both Node.js and JVM.
 | Imperative transformation   | Code                     | ✔️       | ✔️   |
 | Traverse the Java code base | Transform Plugin Visitor | ✔️       | ✔️   |
 | Transform via AST           | AST                      | ✔️       | ✔️   |
+
+Node.js is recommended because it outweighs JVM at:
+
+* Compatibility
+* Flexibility
+* Productivity
