@@ -10,6 +10,7 @@
 * [Intro](https://docs.google.com/presentation/d/1Yvla7pLQCIuKXoY-hpskzY4EXLA5o8fSSL1CfFzLKjc/)
 * [Design](Tech-Detail-Design)
 * [Development](Tech-Detail-Development)
+* [Best Practices](Tech-Detail-Best-Practices)
 * [API Spec](../blob/main/scripts/node/jaspiler/index.d.ts)
 
 # Q & A
