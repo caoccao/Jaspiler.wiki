@@ -13,6 +13,10 @@ Jaspiler is at its early stage with limited feature set. You are welcome taking 
 
 Jaspiler jar file an all-in-one jar file with all the dependencies. It is large because it embeds [Javet](https://github.com/caoccao/Javet) (30+MB) to provide the Node.js runtime environment.
 
+# How to get the AST without transforming it?
+
+Just call `jaspiler.transformSync(..., { ast: true, ... })` with `ast: true`, without `plugins`, and Jaspiler will skip the transformation and return the AST.
+
 # What are the Known Limitations?
 
 * **Comments Might be Lost** - The JDK `JavaCompiler` separates the `DocScanner` and `TreeScanner` so that the comments between 2 AST trees are lost. Luckily the comments are still preserved in the parent AST trees. So, if the parent trees are not changed during the transformation, the comments do get preserved. Otherwise, the comments are lost.
