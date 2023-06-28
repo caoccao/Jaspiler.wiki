@@ -1,3 +1,13 @@
+# Goals
+
+In this tutorial, you are going to learn:
+
+* How to create a Jaspiler runtime environment.
+* How to write your first Jaspiler script.
+* What is the typical Jaspiler script development workflow.
+
+# Steps
+
 * Download the all-in-one jar file Jaspiler-${version}.jar from the latest [Actions](https://github.com/caoccao/Jaspiler/actions).
 * Create a JavaScript file test.js as follows:
 
@@ -37,7 +47,7 @@ public class B {
 
 The complete code is at [01_quick_start.js](../blob/main/scripts/node/tutorials/01_quick_start.js)
 
-# Typical Usage
+# Typical Workflow
 
 * Create `test.js`
    * Write a plugin (optional)
