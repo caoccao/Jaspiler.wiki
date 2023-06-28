@@ -3,6 +3,7 @@
 # Tutorials
 
 * [Quick Start](Tutorial-Quick-Start)
+* [Play with Types](Tutorial-Play-With-Types)
 
 # Tech Detail
 
