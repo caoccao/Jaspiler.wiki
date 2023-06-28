@@ -78,3 +78,5 @@ public enum C { // record is converted to enum.
 public record D { // class is converted to record.
 }
 ```
+
+The complete code is at [02_play_with_types.js](../blob/main/scripts/node/tutorials/02_play_with_types.js)
