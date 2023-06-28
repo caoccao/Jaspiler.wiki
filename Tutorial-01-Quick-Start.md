@@ -47,7 +47,9 @@ public class B {
 
 The complete code is at [01_quick_start.js](../blob/main/scripts/node/tutorials/01_quick_start.js)
 
-# Typical Workflow
+# Summary
+
+A typical Jaspiler script development workflow consists of the following steps.
 
 * Create `test.js`
    * Write a plugin (optional)
