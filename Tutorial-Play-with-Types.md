@@ -63,18 +63,18 @@ console.info(result.code);
 
 * The output is:
 
-```text
+```java
 package com.test;
 
-public interface A {
+public interface A { // class is converted to interface.
 }
 
-public class B {
+public class B { // interface is converted to class.
 }
 
-public enum C {
+public enum C { // record is converted to enum.
 }
 
-public record D {
+public record D { // class is converted to record.
 }
 ```
