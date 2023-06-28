@@ -2,8 +2,8 @@
 
 # Tutorials
 
-* [Quick Start](Tutorial-Quick-Start)
-* [Play with Types](Tutorial-Play-With-Types)
+* [Quick Start](Tutorial-01-Quick-Start)
+* [Play with Types](Tutorial-02-Play-With-Types)
 
 # Tech Detail
 
