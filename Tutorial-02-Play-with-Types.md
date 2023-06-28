@@ -80,3 +80,8 @@ public record D { // class is converted to record.
 ```
 
 The complete code is at [02_play_with_types.js](../blob/main/scripts/node/tutorials/02_play_with_types.js)
+
+# Summary
+
+* It's easy to get intellisense.
+* Almost all nodes in the visitor events can be consumed and changed.
