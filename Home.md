@@ -4,6 +4,7 @@
 
 * [Quick Start](Tutorial-01-Quick-Start)
 * [Play with Types](Tutorial-02-Play-With-Types)
+* [Built-in Annotations](Tutorial-03-Built-in-Annotations)
 
 # Tech Detail
 
