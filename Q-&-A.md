@@ -17,6 +17,10 @@ Jaspiler jar file an all-in-one jar file with all the dependencies. It is large 
 
 Just call `jaspiler.transformSync(..., { ast: true, ... })` with `ast: true`, without `plugins`, and Jaspiler will skip the transformation and return the AST.
 
+# How to get the command-line arguments?
+
+Usually `process.argv` carries the command-line arguments in Node.js, however, `process.argv` only has one argument which is the path of `java`. Jaspiler exposes `jaspiler.argv` for the scripts to get the command-line arguments. Please be aware that `jaspiler.argv[0]` is the script path.
+
 # What are the Known Limitations?
 
 * **Comments Might be Lost** - The JDK `JavaCompiler` separates the `DocScanner` and `TreeScanner` so that the comments between 2 AST trees are lost. Luckily the comments are still preserved in the parent AST trees. So, if the parent trees are not changed during the transformation, the comments do get preserved. Otherwise, the comments are lost.
