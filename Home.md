@@ -5,7 +5,7 @@
 * [Quick Start](Tutorial-01-Quick-Start)
 * [Play with Types](Tutorial-02-Play-With-Types)
 * [Built-in Annotations](Tutorial-03-Built-in-Annotations)
-* [Parse argv](Tutorial-04-Parse-Argv)
+* [Parse argv](Tutorial-04-Parse-argv)
 
 # Tech Detail
 
