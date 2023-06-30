@@ -44,9 +44,14 @@ const result = jaspiler.transformSync(
       System.out.println(str); // This method is cleared.
     }
 
-    @JaspilerContract.Change(instruction = "options = { type: 'clear' }")
+    @JaspilerContract.Change(condition = "x == 1", instruction = "options = { type: 'clear' }")
     public int f(int x, int y) {
       return x + y; // This method is cleared.
+    }
+
+    @JaspilerContract.Change(condition = "x == 2", instruction = "options = { type: 'clear' }")
+    public int g(int x, int y) {
+      return x + y; // This method is not cleared.
     }
   }
 
@@ -74,9 +79,14 @@ public class A {
     public void e(String str) {
     }
 
-    @JaspilerContract.Change(instruction = "options = { type: 'clear' }")
+    @JaspilerContract.Change(condition = "x == 1", instruction = "options = { type: 'clear' }")
     public int f(int x, int y) {
         return 0;
+    }
+
+    @JaspilerContract.Change(condition = "x == 2", instruction = "options = { type: 'clear' }")
+    public int g(int x, int y) {
+      return x + y; // This method is not cleared.
     }
 }
 ```
@@ -86,4 +96,4 @@ The complete code is at [03_builtin_annotations.js](../blob/main/scripts/node/tu
 # Summary
 
 * `PluginContractIgnore` processes `@JaspilerContract.Ignore` and removes the annotated types, properties, or methods by default. If `condition` is provided, it evaluates the condition based on the context.
-* `PluginContractChangeMethod` processes `@JaspilerContract.Change` and clears the annotated methods if the type is `clear`. It's quite smart in handling the return value per return type.
+* `PluginContractChangeMethod` processes `@JaspilerContract.Change` and clears the annotated methods if the type is `clear` and the `condition` is provided. It's quite smart in handling the return value per return type.
