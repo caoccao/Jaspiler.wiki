@@ -45,14 +45,12 @@ console.info(`Output: ${argv.output}`);
 * The output is:
 
 ```text
-java -jar Jaspiler-*.jar 04_parse_argv.js -i a -o b
+$ java -jar Jaspiler-*.jar 04_parse_argv.js -i a -o b
 
  Input: a
 Output: b
 
-----------
-
-java -jar Jaspiler-*.jar 04_parse_argv.js --help
+$ java -jar Jaspiler-*.jar 04_parse_argv.js --help
 
 Options:
   -i, --input    the input                                   [string] [required]
