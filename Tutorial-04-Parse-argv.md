@@ -44,7 +44,7 @@ console.info(`Output: ${argv.output}`);
 
 * The output is:
 
-```text
+```shell
 $ java -jar Jaspiler-*.jar 04_parse_argv.js -i a -o b
 
  Input: a
