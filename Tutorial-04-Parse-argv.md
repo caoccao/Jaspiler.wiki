@@ -12,3 +12,39 @@ In this tutorial, you are going to learn:
 ```js
 process.argv = [process.argv[0], ...jaspiler.argv];
 ```
+
+* Once the `process.argv` is updated, you may leverage any Node.js command-line argument modules. For example, let's use `yargs`.
+
+```js
+process.argv = [process.argv[0], ...jaspiler.argv];
+
+const yargs = require('yargs');
+
+const argv = yargs
+  .option('input', {
+    alias: 'i',
+    type: 'string',
+    describe: 'the input',
+    demandOption: true,
+  })
+  .option('output', {
+    alias: 'o',
+    type: 'string',
+    describe: 'the output',
+    demandOption: true,
+  })
+  .version('1.0.0')
+  .help()
+  .argv;
+
+console.info();
+console.info(` Input: ${argv.input}`);
+console.info(`Output: ${argv.output}`);
+```
+
+* The output is:
+
+```text
+ Input: a
+Output: b
+```
