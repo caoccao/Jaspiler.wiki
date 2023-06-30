@@ -13,7 +13,7 @@ In this tutorial, you are going to learn:
 process.argv = [process.argv[0], ...jaspiler.argv];
 ```
 
-* Once the `process.argv` is updated, you may leverage any Node.js command-line argument modules. For example, let's use `yargs`.
+* Once the `process.argv` is updated, you may leverage any Node.js command-line parsing modules. For example, let's use `yargs`.
 
 ```js
 process.argv = [process.argv[0], ...jaspiler.argv];
@@ -58,3 +58,9 @@ Options:
       --version  Show version number                                   [boolean]
       --help     Show help                                             [boolean]
 ```
+
+# Summary
+
+* Jaspiler allows the scripts to parse the argv in the Node.js way.
+* All kinds of Node.js command-line parsing modules can be used.
+* The script itself is supposed to be the first argument.
