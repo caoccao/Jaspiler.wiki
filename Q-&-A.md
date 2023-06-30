@@ -19,7 +19,7 @@ Just call `jaspiler.transformSync(..., { ast: true, ... })` with `ast: true`, wi
 
 # How to get the command-line arguments?
 
-Usually `process.argv` carries the command-line arguments in Node.js, however, `process.argv` only has one argument which is the path of `java`. Jaspiler exposes `jaspiler.argv` for the scripts to get the command-line arguments. Please be aware that `jaspiler.argv[0]` is the script path. The backward compatible way is to update the `process.argv` by `process.argv = [process.argv[0], ...jaspiler.argv];`.
+Please visit [Parse argv](Tutorial-04-Parse-argv)
 
 # What are the Known Limitations?
 
