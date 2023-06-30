@@ -9,7 +9,7 @@ In this tutorial, you are going to learn:
 # Steps
 
 * Download the all-in-one jar file Jaspiler-${version}.jar from the latest [Actions](https://github.com/caoccao/Jaspiler/actions).
-* Create a JavaScript file `01_quick_start.js` as follows:
+* Create a JavaScript file `test.js` as follows:
 
 ```js
 const result = jaspiler.transformSync(
@@ -33,7 +33,7 @@ console.info(result.code);
 * Execute the command as follows:
 
 ```sh
-java -jar Jaspiler-${version}.jar 01_quick_start.js
+java -jar Jaspiler-${version}.jar test.js
 ```
 
 * The output is as follows:
