@@ -3,7 +3,7 @@
 In this tutorial, you are going to learn:
 
 * How to pass the command-line arguments.
-* How to leverage any Node.js command-line argument modules.
+* How to leverage any Node.js command-line parsing modules.
 
 # Steps
 
